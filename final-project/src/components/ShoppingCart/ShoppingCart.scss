@@ -1,0 +1,96 @@
+.ShoppingCart {
+  padding: 2rem;
+  direction: rtl;
+  text-align: right;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://thumbs.dreamstime.com/b/stylish-mini-shopping-cart-against-vibrant-bokeh-background-perfect-creating-eyecatching-visuals-ecommerce-334091015.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.cart-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.product-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: flex-start;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #fffce8;
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin-left: 1rem;
+}
+
+.cart-item-details h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.cart-item-details p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.cart-item-details button {
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.cart-total-container {
+  margin-top: 2rem;
+  display: inline-flex; // במקום flex בלבד
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.5rem;
+  border: 2px solid #d4a10c;
+  border-radius: 1rem; // עיגול פינות
+  padding: 0.5rem 1rem;
+  background-color: #fffce8; // אופציונלי: רקע בהיר
+
+  button {
+    background-color: #d4a10c;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+  }
+}
+
+.cart-total-label {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.cart-total-value {
+  font-size: 1.6rem;
+  color: #d4a10c;
+  font-weight: bold;
+}

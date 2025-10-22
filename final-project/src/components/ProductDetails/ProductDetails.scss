@@ -1,0 +1,147 @@
+.ProductDetails {
+  direction: rtl;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #d4a10c;
+
+  .product-container {
+    display: flex;
+    gap: 2rem;
+    max-width: 1000px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 2rem;
+  }
+
+  .product-image {
+    width: 400px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .product-name {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    .product-description {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 1.5rem;
+      font-weight: bold;
+    }
+
+    .product-details-text {
+      font-size: 1rem;
+      color: #444;
+      margin-bottom: 2rem;
+      font-weight: bold;
+      strong {
+        font-size: 1rem;
+        color: #444;
+        font-weight: bold;
+      }
+    }
+
+    .add-to-cart-button {
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      border: none;
+      background-color: #d4a10c;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      &:hover {
+        background: linear-gradient(to right, #f0c040, #d4a10c);
+        transform: scale(1.02);
+      }
+    }
+  }
+}
+
+.reviews-container {
+  height: 30vh;
+  margin-bottom: 10px;
+  p {
+    font-weight: bold;
+    font-size: 20px;
+  }
+  small {
+    font-size: 14px;
+  }
+
+  .delete-review-button {
+    background-color: #e53935;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    width: 90px;
+    height: auto;
+    font-size: 8px;
+    font-weight: bold;
+  }
+}
+
+.add-review-container {
+  margin-bottom: 50px;
+  button {
+    width: 20%;
+    height: 45px;
+    font-size: 18px;
+    background: linear-gradient(to right, #d4a10c, #d4a10c);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 8px;
+  }
+  button:hover {
+    background: linear-gradient(to right, #f0c040, #d4a10c);
+    transform: scale(1.02);
+  }
+  input {
+    width: 100%;
+    height: 42px;
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #d4a10c;
+  }
+  input:focus {
+    outline: none;
+    border-color: #d4a10c;
+    box-shadow: 0 0 3px 2px #d4a10c;
+  }
+}
+
+.add-review-button {
+  padding: 8px 14px;
+  font-size: 14px;
+  background: transparent;
+  color: #d4a10c;
+  border: 2px solid #d4a10c;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin-right: 160px;
+  margin-top: 5px;
+}

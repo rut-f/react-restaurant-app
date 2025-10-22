@@ -1,0 +1,47 @@
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home-page {
+  height: 100vh;
+  width: 100%;
+  background-image: url("https://muse.world/wp-content/uploads/2021/05/londondairy3.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 80px;
+  direction: rtl;
+  font-family: 'Arial', sans-serif;
+}
+
+.home-box {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 600px;
+  animation: fadeSlideUp 0.8s ease-out;
+}
+
+.home-box h1 {
+  font-size: 2.8rem; // גודל כמו קודם
+  color: #d4a10c; // צבע זהב
+  margin-bottom: 1rem;
+}
+
+.home-box p {
+  font-size: 1.2rem; // החזרת הגודל המקורי
+  color: #333;
+  margin-bottom: 1rem;
+}

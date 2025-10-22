@@ -1,0 +1,26 @@
+.custom-toast {
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  padding: 16px;
+  font-size: 1rem;
+  animation: fadein 0.3s ease-out;
+  &.success {
+    background-color: #28a745;
+  }
+  &.error {
+    background-color: #dc3545;
+  }
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
